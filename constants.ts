@@ -1,9 +1,9 @@
 import { Product, User, UserRole } from './types';
 
 export const MOCK_USERS: User[] = [
-  { id: 'u1', name: 'Sam (Owner)', role: UserRole.OWNER, pin: '1111' },
-  { id: 'u2', name: 'Sarah (Manager)', role: UserRole.MANAGER, pin: '2222' },
-  { id: 'u3', name: 'Chris (Cashier)', role: UserRole.CASHIER, pin: '3333' },
+  { id: 'u1', name: 'DoubleSam (Owner)', role: UserRole.OWNER, pin: '1111' },
+  { id: 'u2', name: '(Manager)', role: UserRole.MANAGER, pin: '2222' },
+  { id: 'u3', name: '(Cashier)', role: UserRole.CASHIER, pin: '3333' },
 ];
 
 export const INITIAL_PRODUCTS: Product[] = [
