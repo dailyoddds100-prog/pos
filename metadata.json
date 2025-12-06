@@ -1,0 +1,7 @@
+{
+  "name": "Double Sam SmartPOS",
+  "description": "An offline-first, AI-powered Point of Sale system for supermarkets featuring inventory management, sales analytics, and intelligent business insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
